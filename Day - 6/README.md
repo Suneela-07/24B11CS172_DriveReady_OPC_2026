@@ -1,4 +1,4 @@
-# 🛡️ ScamShield – Day 6: Workflows, Planning and LangGraph
+# ScamShield – Day 6: Workflows, Planning and LangGraph
 
 ## Overview
 
