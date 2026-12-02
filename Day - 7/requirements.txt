@@ -1,0 +1,26 @@
+
+# AI and Agentic Workflow
+groq
+langgraph
+
+# Environment Configuration
+python-dotenv
+
+# Dashboard
+streamlit
+
+# Data Processing
+pandas
+numpy
+
+# Security and HTTP Requests
+requests
+
+# PDF Invoice Processing
+pymupdf
+
+# Database
+sqlalchemy
+
+# Testing
+pytest
